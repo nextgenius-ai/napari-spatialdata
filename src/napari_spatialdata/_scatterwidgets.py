@@ -26,7 +26,10 @@ from spatialdata._types import ArrayLike
 
 from napari_spatialdata._model import DataModel
 from napari_spatialdata._widgets import AListWidget, ComponentWidget
-from napari_spatialdata.constants.config import POINT_SIZE_SCATTERPLOT_WIDGET
+from napari_spatialdata.constants.config import (
+    POINT_SIZE_SCATTERPLOT_DEFAULT,
+    POINT_SIZE_SCATTERPLOT_WIDGET,
+)
 
 __all__ = [
     "PlotWidget",
@@ -759,6 +762,7 @@ class PlotWidget(GraphicsLayoutWidget):
                     pen=None,
                     symbolPen=self.symbolPen,
                     symbol="o",
+                    symbolSize=POINT_SIZE_SCATTERPLOT_DEFAULT,
                     clear=True,
                     symbolBrush=self.brushes,
                 )
@@ -774,6 +778,7 @@ class PlotWidget(GraphicsLayoutWidget):
                     pen=None,
                     symbolPen=self.symbolPen,
                     symbolBrush=self.brushes,
+                    symbolSize=POINT_SIZE_SCATTERPLOT_DEFAULT,
                     clear=True,
                 )
             # plot the pseudo scatter plot on y axis
@@ -786,6 +791,7 @@ class PlotWidget(GraphicsLayoutWidget):
                     pen=None,
                     symbolPen=self.symbolPen,
                     symbolBrush=self.brushes,
+                    symbolSize=POINT_SIZE_SCATTERPLOT_DEFAULT,
                     clear=True,
                 )
 
